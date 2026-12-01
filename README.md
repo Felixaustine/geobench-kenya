@@ -47,7 +47,7 @@ Grassland and cropland remain comparatively difficult to distinguish. Water perf
 
 ## Reproduction
 
-Raw and derived satellite CSVs and coordinate-level predictions are withheld from public distribution while upstream redistribution terms are reviewed. The local research package was used for the reported experiments. The source scripts and reproduction instructions will be added separately; the public repository is not yet a complete executable release.
+Raw and derived satellite CSVs and coordinate-level predictions are withheld from public distribution while upstream redistribution terms are reviewed. The local research package was used for the reported experiments. See [reproduction instructions](REPRODUCE.md) for installation, a synthetic smoke test, and the full workflow. The [Earth Engine scripts](earth_engine/) describe data acquisition; [Python scripts](src/) and [notebooks](notebooks/) implement the downstream analysis. [Aggregate benchmark results](results/summary.csv) are available without downloading satellite data. Geographic plots and confusion matrices can be regenerated locally after obtaining the exports.
 
 ## Limitations
 
