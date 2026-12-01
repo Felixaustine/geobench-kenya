@@ -51,6 +51,12 @@ The matrices below show pooled out-of-fold counts. Rows are WorldCover reference
 
 Random validation matrices: [AlphaEarth](results/confusion_random_AlphaEarth.svg) and [Sentinel-2](results/confusion_random_Sentinel-2.svg). The corresponding count tables are in [results](results/).
 
+### Where predictions go wrong
+
+![Aggregated spatial error rates](results/spatial_error_grid.svg)
+
+The map summarizes spatial out-of-fold prediction errors in 2-degree cells with at least 20 samples. It does not show individual point coordinates or administrative boundaries. The rates describe this balanced reference sample, not the error rate of all land in each cell. The [aggregate counts](results/spatial_error_grid.csv) are available for inspection.
+
 ## Data and methods
 
 - [ESA WorldCover 2021](https://developers.google.com/earth-engine/datasets/catalog/ESA_WorldCover_v200): nine classes, 300 points per class, 100 m sampling grid, seed 42, with Kenya defined by FAO GAUL 2015 level 0.
