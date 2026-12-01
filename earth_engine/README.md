@@ -1,0 +1,3 @@
+# Earth Engine exports
+
+Run `01_reference.js` in the Earth Engine Code Editor and submit the Drive export. Upload the CSV as a table asset using longitude as X, latitude as Y and EPSG:4326. Replace the asset ID in the other two scripts with your own asset path, run each script, and submit each export. Download all three CSVs into the local `data/` directory. These scripts reconstruct the extraction logic used for the study; they have not been rerun in Earth Engine after being condensed for publication. Catalog updates can affect exact reproduction. The original reference labels were sampled at 100 m rather than independently checked at native resolution.
