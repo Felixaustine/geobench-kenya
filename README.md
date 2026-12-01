@@ -37,6 +37,20 @@ Pooled out-of-fold F1 scores (distinct from mean fold F1):
 
 Grassland and cropland remain comparatively difficult to distinguish. Water performs well with either representation.
 
+## Visual results
+
+![Mean macro F1 comparison](results/comparison.svg)
+
+![Class-level spatial F1](results/class_comparison.svg)
+
+The matrices below show pooled out-of-fold counts. Rows are WorldCover reference classes and columns are predictions. Darker cells indicate larger fractions of each reference class.
+
+![AlphaEarth spatial confusion matrix](results/confusion_spatial_AlphaEarth.svg)
+
+![Sentinel-2 spatial confusion matrix](results/confusion_spatial_Sentinel-2.svg)
+
+Random validation matrices: [AlphaEarth](results/confusion_random_AlphaEarth.svg) and [Sentinel-2](results/confusion_random_Sentinel-2.svg). The corresponding count tables are in [results](results/).
+
 ## Data and methods
 
 - [ESA WorldCover 2021](https://developers.google.com/earth-engine/datasets/catalog/ESA_WorldCover_v200): nine classes, 300 points per class, 100 m sampling grid, seed 42, with Kenya defined by FAO GAUL 2015 level 0.
@@ -47,7 +61,7 @@ Grassland and cropland remain comparatively difficult to distinguish. Water perf
 
 ## Reproduction
 
-Raw and derived satellite CSVs and coordinate-level predictions are withheld from public distribution while upstream redistribution terms are reviewed. The local research package was used for the reported experiments. See [reproduction instructions](REPRODUCE.md) for installation, a synthetic smoke test, and the full workflow. The [Earth Engine scripts](earth_engine/) describe data acquisition; [Python scripts](src/) and [notebooks](notebooks/) implement the downstream analysis. [Aggregate benchmark results](results/summary.csv) are available without downloading satellite data. Geographic plots and confusion matrices can be regenerated locally after obtaining the exports.
+Raw and derived satellite CSVs and coordinate-level predictions are withheld from public distribution while upstream redistribution terms are reviewed. The local research package was used for the reported experiments. See [reproduction instructions](REPRODUCE.md) for installation, a synthetic smoke test, and the full workflow. The [Earth Engine scripts](earth_engine/) describe data acquisition; [Python scripts](src/) and [notebooks](notebooks/) implement the downstream analysis. [Aggregate benchmark results](results/summary.csv) are available without downloading satellite data. Geographic plots can be regenerated locally after obtaining the exports. The public figures above are aggregate outputs, not individual sample records.
 
 ## Limitations
 
@@ -57,4 +71,4 @@ Future work could examine buffered regional splits, additional baselines, indepe
 
 ## Data attribution
 
-Credit the original providers linked above. No blanket license is assigned to third-party data; check provider terms before redistribution.
+The AlphaEarth Foundations Satellite Embedding dataset is produced by Google and Google DeepMind. AlphaEarth and ESA WorldCover are CC BY 4.0; Sentinel-2 is governed by the Copernicus Sentinel data terms. FAO GAUL 2015 has specific non-commercial and institutional-use conditions. See [data availability and attribution](data/README.md) for details. No blanket license is assigned to third-party data.
