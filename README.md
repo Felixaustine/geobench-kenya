@@ -67,6 +67,8 @@ The map summarizes spatial out-of-fold prediction errors in 2-degree cells with 
 
 ## Reproduction
 
+The downstream workflow was successfully rerun from a fresh GitHub clone on Windows on 2 December 2026, using Python 3.13.14 and the original satellite exports. All four mean benchmark scores reproduced to the reported precision, and all three notebooks completed. See the [validation record](VALIDATION.md) for the checks and remaining limitations.
+
 Raw and derived satellite CSVs and coordinate-level predictions are withheld from public distribution while upstream redistribution terms are reviewed. The local research package was used for the reported experiments. See [reproduction instructions](REPRODUCE.md) for installation, a synthetic smoke test, and the full workflow. The [Earth Engine scripts](earth_engine/) describe data acquisition; [Python scripts](src/) and [notebooks](notebooks/) implement the downstream analysis. [Aggregate benchmark results](results/summary.csv) are available without downloading satellite data. Geographic plots can be regenerated locally after obtaining the exports. The public figures above are aggregate outputs, not individual sample records.
 
 ## Limitations
