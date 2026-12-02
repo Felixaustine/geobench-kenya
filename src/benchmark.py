@@ -25,7 +25,7 @@ def run(df, out, block_deg=.5, synthetic=False):
     if len(classes)<2 or min(pd.Series(y).value_counts())<5 or len(set(groups))<5: raise ValueError('Need at least two classes, five samples per class, and five spatial blocks')
     rows=[]; preds=[]
     for scheme,splitter in [('random',StratifiedKFold(5,shuffle=True,random_state=42)),('spatial',StratifiedGroupKFold(5,shuffle=True,random_state=42))]:
-        for fold,(tr,te) in enumerate(splitter.split(df,y,groups),1):
+        for fold,(tr,te) in enumerate(splitter.split(df, y, groups if scheme == 'spatial' else None),1):
             if scheme=='spatial': assert not set(groups[tr])&set(groups[te])
             for name,cols in [('Sentinel-2',S2),('AlphaEarth',AE)]:
                 model=RandomForestClassifier(n_estimators=200,class_weight='balanced',random_state=42,n_jobs=4)
